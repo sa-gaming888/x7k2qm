@@ -12,7 +12,7 @@ import re
 import struct
 from typing import Dict, Optional, Tuple
 
-FALLBACK = "1.0.6"                      # 11-13 12:30 維護改版（使用者「先改版號」）；11-07 是 1.0.4 → 1.0.5
+FALLBACK = "1.0.7"                      # 11-27 16:00 維護改版（12-02 遊戲熱更新後登入畫面確認 1.0.7）；11-13 是 1.0.5 → 1.0.6
 DEFAULT_BUNDLE = ""
 BUNDLE_OFFSET = 331                     # bundle 去掉前 331 bytes 是標準 UnityFS（REVERSE-ENGINEERING §1）
 

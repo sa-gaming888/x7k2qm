@@ -3705,19 +3705,17 @@
 },
 {
 "ID": 10209002,
-"nameCn": "镜子的精灵",
-"nameTn": "鏡子的精靈",
-"nameKr": "거울의 정령",
+"nameCn": "镜子的精灵lv2",
+"nameTn": "鏡子的精靈lv2",
+"nameKr": "거울의 정령lv2",
 "desInfoCn": "反射100%物理伤害给攻击者",
 "desInfoTn": "反射100%物理傷害給攻擊者",
 "showName": true,
 "banType": 1,
-"targetEx": 204,
-"targetExNum": 9,
 "costRule": 201,
 "costNum": {
-"min": 5,
-"max": 5
+"min": 20,
+"max": 20
 },
 "desInfoKr": "물리 데미지의 100%를 반사"
 },
@@ -20381,6 +20379,91 @@
 "max": 0
 },
 "desInfoKr": "1턴 동안 힘을 모은 후, 다음 공격 시 공격력 130% 증가",
+"inherited": true
+},
+{
+"ID": 81024001,
+"nameCn": "突袭",
+"nameTn": "突襲",
+"nameKr": "모아치기",
+"desInfoCn": "攻+100%  防-30% 突袭对手，使用技能后次回合待机1回合",
+"desInfoTn": "攻+100%  防-30% 突襲對手，使用技能後次回合待機1回合",
+"showName": true,
+"targetEx": 0,
+"targetExNum": 0,
+"costRule": 201,
+"costNum": {
+"min": 0,
+"max": 0
+},
+"desInfoKr": "공격력 +100%, 방어력 -30%: 상대를 기습 공격하며, 스킬 사용 후 다음 턴에 1턴 동안 대기 상태",
+"inherited": true
+},
+{
+"ID": 81025001,
+"nameCn": "嗜血狂袭",
+"nameTn": "嗜血狂襲",
+"nameKr": "피의 광란",
+"desInfoCn": "攻+75% 防-30%  吸收伤害50%",
+"desInfoTn": "攻+75% 防-30%  吸收傷害50%",
+"showName": true,
+"costRule": 102,
+"costNum": {
+"min": 0,
+"max": 0
+},
+"desInfoKr": "공격력 +75%, 방어력 -30%, 공격 데미지 50% 흡수",
+"inherited": true
+},
+{
+"ID": 81026001,
+"nameCn": "野蛮撞击",
+"nameTn": "野蠻撞擊",
+"nameKr": "난폭한충돌",
+"desInfoCn": "攻+60% 防-30%  命中宠物概率逃回宠物栏",
+"desInfoTn": "攻+60% 防-30%  命中寵物概率逃回寵物欄",
+"showName": true,
+"costRule": 201,
+"costNum": {
+"min": 0,
+"max": 0
+},
+"desInfoKr": "공격력 +60%, 방어력 -30%: 펫에게 명중 시 일정 확률로 펫을 펫창으로 돌려보냄",
+"inherited": true
+},
+{
+"ID": 81027001,
+"nameCn": "逆光",
+"nameTn": "逆光",
+"nameKr": "역광",
+"desInfoCn": "敌方一排单位属性反转",
+"desInfoTn": "敌方一排单位属性反转",
+"showName": true,
+"targetEx": 602,
+"targetExNum": 4,
+"costRule": 201,
+"costNum": {
+"min": 20,
+"max": 20
+},
+"desInfoKr": "적군 한 줄의 유닛 속성을 반전시킵니다"
+},
+{
+"ID": 81028001,
+"nameCn": "嗜血狂狼",
+"nameTn": "嗜血狂狼",
+"nameKr": "흡혈광랑",
+"desInfoCn": "攻+80% 防减30%  对敌人进行3-10段攻击 吸收伤害50%",
+"desInfoTn": "攻+80% 防减30%  对敌人进行3-10段攻击 吸收伤害50%",
+"showName": true,
+"targetEx": 0,
+"targetExNum": 0,
+"costRule": 201,
+"costNum": {
+"min": 0,
+"max": 0
+},
+"desInfoKr": "공격력 +80%, 방어력 30% 감소, 적에게 3~10회 연속 공격, 피해 흡수 50%",
 "inherited": true
 }
 ]

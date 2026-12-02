@@ -54282,7 +54282,7 @@
 "nameCn": "超级饲育员",
 "nameTn": "超級飼育員",
 "nameKr": "전문 사육원",
-"visable": true,
+"visable": false,
 "map": 1003,
 "x": 18,
 "y": 13,
@@ -86393,7 +86393,7 @@
 {
 "ID": 3596,
 "nameCn": "宠物缓存",
-"nameTn": "宠物緩存",
+"nameTn": "寵物緩存",
 "nameKr": "페트임시보관소",
 "openUIName": "UIHuiShouPetScreen",
 "visable": true,
@@ -88727,12 +88727,6 @@
 "dir": 7,
 "imageId": 16047,
 "ridePetImage": 0,
-"beginTask": [
-{
-"taskId": 600300001,
-"scriptId": 3526
-}
-],
 "script": [
 3147
 ],
@@ -88741,6 +88735,38 @@
 "defaultMsgKr": "쟈루섬은 생물자원이 풍부하여 우뚝 솟은 나무들, 얽힌 덩굴, 무성한 꽃과 식물들이 녹색 미로처럼 얽혀 있습니다.",
 "npcArgs": [
 {}
+],
+"composeArg": [
+4952,
+4953,
+4954,
+4955,
+4956,
+4957,
+4958,
+4959,
+4960,
+4961,
+4962,
+4963,
+4964,
+4965,
+4966,
+4967,
+4968,
+4969,
+4970,
+4971,
+4972,
+4973,
+4974,
+4975,
+4976,
+4977,
+4978,
+4979,
+4980,
+4981
 ]
 },
 {
@@ -97781,6 +97807,42 @@
 "skillCostType": 3,
 "skillCost": 0,
 "skillRequire": 0
+},
+{
+"itemId": 7411,
+"price": 20000,
+"currency": 3,
+"skillLevel": 1,
+"skillCostType": 3,
+"skillCost": 0,
+"skillRequire": 0
+},
+{
+"itemId": 7412,
+"price": 20000,
+"currency": 3,
+"skillLevel": 1,
+"skillCostType": 3,
+"skillCost": 0,
+"skillRequire": 0
+},
+{
+"itemId": 7413,
+"price": 20000,
+"currency": 3,
+"skillLevel": 1,
+"skillCostType": 3,
+"skillCost": 0,
+"skillRequire": 0
+},
+{
+"itemId": 7415,
+"price": 20000,
+"currency": 3,
+"skillLevel": 1,
+"skillCostType": 3,
+"skillCost": 0,
+"skillRequire": 0
 }
 ]
 },
@@ -100936,8 +100998,8 @@
 "openUIName": "UILianCongHuoDongScreen",
 "visable": false,
 "map": 1005,
-"x": 46,
-"y": 43,
+"x": 35,
+"y": 13,
 "dir": 1,
 "imageId": 50248,
 "npcArgs": [
@@ -106593,7 +106655,7 @@
 "nameTn": "衝級活動",
 "nameKr": "625만포NPC",
 "openUIName": "LevelingActivityScreen",
-"visable": true,
+"visable": false,
 "map": 1005,
 "x": 41,
 "y": 34,
@@ -106699,7 +106761,11 @@
 4426,
 4427,
 4428,
-4429
+4429,
+4430,
+4431,
+5006,
+5007
 ]
 },
 {
@@ -106753,7 +106819,15 @@
 4830,
 4831,
 4832,
-4833
+4833,
+4982,
+4983,
+4984,
+4985,
+4986,
+4987,
+4988,
+4989
 ]
 },
 {
@@ -107208,9 +107282,9 @@
 "nameKr": "초특급 페트 키우기 대회",
 "openUIName": "UINewLianChongScreen",
 "visable": false,
-"map": 1000,
-"x": 96,
-"y": 80,
+"map": 1005,
+"x": 35,
+"y": 13,
 "dir": 1,
 "imageId": 101871,
 "npcArgs": [
@@ -112384,7 +112458,7 @@
 },
 {
 "ID": 10550,
-"nameCn": "裝備升級",
+"nameCn": "装备升级",
 "nameTn": "裝備升級",
 "nameKr": "장비 업그레이드",
 "openUIName": "UICaiLiaoHeChengScreen",
@@ -112406,14 +112480,20 @@
 93003,
 93004,
 93005,
+93269,
+93272,
 93007,
 93008,
 93009,
 93010,
+93270,
+93273,
 93012,
 93013,
 93014,
 93015,
+93271,
+93274,
 93047,
 93048,
 93058,
@@ -112462,7 +112542,15 @@
 4948,
 4949,
 4950,
-4951
+4951,
+5008,
+5009,
+5010,
+5011,
+5012,
+5013,
+5014,
+5015
 ]
 },
 {
@@ -112495,7 +112583,7 @@
 {
 "ID": 10553,
 "nameCn": "五殿阎罗",
-"nameTn": "五殿阎罗",
+"nameTn": "五殿閻羅",
 "nameKr": "지옥 5층",
 "visable": true,
 "map": 1005,
@@ -112516,14 +112604,14 @@
 },
 {
 "ID": 10554,
-"nameCn": "熔岩秘境",
-"nameTn": "熔岩秘境",
-"nameKr": "용암 비경",
-"visable": false,
+"nameCn": "勇者空间",
+"nameTn": "勇者空间",
+"nameKr": "용사의 공간",
+"visable": true,
 "map": 1005,
-"x": 7,
-"y": 30,
-"dir": 5,
+"x": 35,
+"y": 13,
+"dir": 7,
 "imageId": 125159,
 "ridePetImage": 0,
 "script": [
@@ -112694,15 +112782,15 @@
 },
 {
 "ID": 10562,
-"nameCn": "秘境炎魔王",
-"nameTn": "秘境炎魔王",
-"nameKr": "비경 염마왕",
+"nameCn": "勇者空间",
+"nameTn": "勇者空间",
+"nameKr": "용사의 공간",
 "visable": true,
-"map": 82016,
-"x": 50,
-"y": 29,
-"dir": 1,
-"imageId": 107481,
+"map": 66012,
+"x": 15,
+"y": 14,
+"dir": 7,
+"imageId": 101156,
 "ridePetImage": 0,
 "script": [
 3639
@@ -112786,7 +112874,7 @@
 },
 {
 "ID": 10564,
-"nameCn": "PK大賽",
+"nameCn": "PK大赛",
 "nameTn": "PK大賽",
 "nameKr": "PK 대회",
 "openUIName": "UIPKDaSaiBaoMingScreen",
@@ -112833,7 +112921,7 @@
 },
 {
 "ID": 10565,
-"nameCn": "職業裝備置換",
+"nameCn": "职业装备置换",
 "nameTn": "職業裝備置換",
 "nameKr": "직업 장비 교환",
 "openUIName": "UIDuiHuanScreen",
@@ -113150,6 +113238,7 @@
 "ID": 10575,
 "nameCn": "祝福打造",
 "nameTn": "祝福打造",
+"nameKr": "축복 제작",
 "openUIName": "UIDuiHuanScreen",
 "visable": true,
 "map": 1005,
@@ -113275,7 +113364,23 @@
 4941,
 4942,
 4943,
-4944
+4944,
+4990,
+4991,
+4992,
+4993,
+4994,
+4995,
+4996,
+4997,
+4998,
+4999,
+5000,
+5001,
+5002,
+5003,
+5004,
+5005
 ]
 }
 ]

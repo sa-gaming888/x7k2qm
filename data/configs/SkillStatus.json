@@ -2269,14 +2269,13 @@
 },
 {
 "ID": 10063002,
-"nameCn": "镜反射*3",
-"nameTn": "鏡反射*3",
-"nameKr": "거울반사*3",
+"nameCn": "镜反射*2",
+"nameTn": "鏡反射*2",
+"nameKr": "거울반사*2",
 "descCn": "反射100%伤害给施法者",
 "descTn": "反射100%傷害給施法者",
 "icon": "skill_34",
 "effect": {
-"effectId": 200044,
 "type": 1
 },
 "buffType": 1,
@@ -2291,7 +2290,7 @@
 "para5": 0,
 "para6": 0,
 "para7": 0,
-"effectCount": 3
+"effectCount": 2
 }
 ]
 },
@@ -11830,6 +11829,74 @@
 "para6": 0,
 "para7": 0
 }
+]
+},
+{
+"ID": 6022001,
+"nameCn": "突袭",
+"nameTn": "突襲",
+"nameKr": "모아치기",
+"descCn": "攻+100%  防-30% 突袭对手，使用技能后次回合待机1回合",
+"descTn": "攻+100%  防-30% 突襲對手，使用技能後次回合待機1回合",
+"icon": "skill_11",
+"effect": {
+"type": 1
+},
+"buffType": 1,
+"descKr": "공격 +100% 방어 -30%",
+"statusEffect": [
+{}
+]
+},
+{
+"ID": 6023001,
+"nameCn": "嗜血狂袭",
+"nameTn": "嗜血狂襲",
+"nameKr": "피의 광란",
+"descCn": "攻+75% 防-30%",
+"descTn": "攻+75% 防-30%",
+"icon": "skill_11",
+"effect": {
+"type": 1
+},
+"buffType": 1,
+"descKr": "공격 +75% 방어 -30%",
+"statusEffect": [
+{}
+]
+},
+{
+"ID": 6024001,
+"nameCn": "野蛮撞击",
+"nameTn": "野蠻撞擊",
+"nameKr": "난폭한충돌",
+"descCn": "攻+60% 防-30%",
+"descTn": "攻+60% 防-30%",
+"icon": "skill_11",
+"effect": {
+"type": 1
+},
+"buffType": 1,
+"descKr": "공격 +60% 방어 -30%",
+"statusEffect": [
+{}
+]
+},
+{
+"ID": 6025001,
+"nameCn": "嗜血狂狼",
+"nameTn": "嗜血狂狼",
+"nameKr": "흡혈광랑",
+"descCn": "攻+80% 防-30%",
+"descTn": "攻+80% 防-30%",
+"icon": "skill_11",
+"effect": {
+"type": 1
+},
+"buffType": 1,
+"descKr": "공격 +80% 방어 -30%",
+"statusEffect": [
+{}
 ]
 }
 ]

@@ -4508,7 +4508,7 @@
 },
 {
 "ID": 125303,
-"petId": 10043,
+"petId": 24259,
 "rideAttrList": [
 {
 "attrName": "hpMaxFix",
@@ -4523,7 +4523,7 @@
 },
 {
 "ID": 126331,
-"petId": 23868,
+"petId": 24260,
 "rideAttrList": [
 {
 "attrName": "hpMaxFix",
@@ -4538,7 +4538,7 @@
 },
 {
 "ID": 126386,
-"petId": 24053,
+"petId": 24258,
 "rideAttrList": [
 {
 "attrName": "hpMaxFix",
@@ -6657,5 +6657,20 @@
 "duanfajianv": 210022,
 "shotaonv": 210022,
 "lamei": 210022
+},
+{
+"ID": 125304,
+"petId": 24257,
+"rideAttrList": [
+{
+"attrName": "hpMaxFix",
+"attrValue": 2
+}
+],
+"needlearn": true,
+"rideType": {
+"type": 256
+},
+"rule": 382
 }
 ]

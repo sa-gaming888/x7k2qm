@@ -44,12 +44,15 @@ KEEPER_PATH = [(15, 21), (15, 20), (15, 19), (15, 18), (15, 17), (15, 16), (16, 
 MAX_SELL = 20                       # 一次最多賣幾隻（上限保護）
 PRICES = ((140, 500000), (130, 350000), (120, 225000), (100, 100000), (80, 50000))   # 店長對話的價格（只記日誌對照）
 LOCKED = 1                          # Pet_PetInfo.petLock＝1：上鎖
+KEEP_SCORE = 1000                   # 伺服器評分 ≥ 這個的不賣（人龍、老虎合蛋門檻；0＝不看評分）
 
 
 def add_args(ap) -> None:
     ap.add_argument("--pet-id", dest="pet_id", type=int, required=True, help="要賣的寵物種類（petId，例：利則諾頓 54）")
     ap.add_argument("--min-level", dest="min_level", type=int, default=120, help="等級 ≥ 這個才賣（預設 120；最低 80）")
     ap.add_argument("--max-grade", dest="max_grade", type=int, default=2, help="檔差 ≤ 這個才賣（預設 2，即 +3 以下）")
+    ap.add_argument("--keep-score", dest="keep_score", type=int, default=KEEP_SCORE,
+                    help=f"伺服器評分 ≥ 這個的不賣（預設 {KEEP_SCORE}：檔差低但已經達標的留著；0＝不看評分）")
     ap.add_argument("--who", default=None, help="只賣這些角色的（身上＋個倉；名字逗號分隔，預設全隊）")
     ap.add_argument("--max-count", dest="max_count", type=int, default=MAX_SELL, help=f"最多賣幾隻（預設 {MAX_SELL}）")
     ap.add_argument("--confirm-sell", dest="confirm_sell", action="store_true", help="--apply 時一定要加（賣寵物不可逆）")
@@ -115,6 +118,11 @@ def candidates(p, names: List[str], args) -> Tuple[List[dict], List[str]]:
             return
         if diff > args.max_grade:
             skip.append(f"{tag} 檔差 {diff:+d} > {args.max_grade:+d}")
+            return
+        keep = int(getattr(args, "keep_score", KEEP_SCORE) or 0)
+        if keep and (pet.get("score") or 0) >= keep:
+            # 檔差低但評分已經達標的（還沒改名）不能賣：11-17 第二組一隻 +1 檔 140 級 1000 分的金虎被賣掉（LESSONS #220）
+            skip.append(f"{tag} 評分 {pet.get('score')} ≥ {keep}（達標，不賣）")
             return
         why = refuse_reason(p, who, pet, where == "身上")
         if why:
@@ -336,6 +344,10 @@ def run(p, args) -> Tuple[str, Dict]:
     data = {"plan": [{k: c[k] for k in ("who", "where", "uid", "level", "diff")} for c in cands], "skipped": skip}
     if not getattr(args, "apply", False):
         return f"只列（沒加 --apply）：要賣 {len(cands)} 隻、不賣 {len(skip)} 隻", data
+    if cands and not in_reach(p) and not p.form_team():
+        # 單獨跑（不是 petgoal 叫的）時隊伍不一定還在：練寵停在補抓、隊伍散了再登入，只有隊長傳得回薩村，
+        # 整個工作停在「傳到薩姆吉爾村失敗」（11-17 第二組，LESSONS #219）。隊伍還在時 form_team 什麼都不送
+        raise JobError("賣寵物：組隊失敗，沒有賣（隊員跟不到寵物店，領不到他們的寵物）")
     sold = sell_all(p, cands)
     data["sold"] = sold
     return f"賣了 {len(sold)} 隻寵物，石幣 +{sum(x['gain'] for x in sold)}：{_summary(sold)}", data

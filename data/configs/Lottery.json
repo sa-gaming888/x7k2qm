@@ -18,125 +18,165 @@
 },
 {
 "ID": 1001,
-"nameCn": "魔兽系",
-"descriptionCn": "随机获得火魔兽蛋、风魔兽蛋x1（概率≈1%）",
-"nameKr": "악마류",
-"descriptionKr": "랜덤으로 화악마 알, 풍악마 알 ×1 획득 (확률 약 1%)",
-"imageId": 250267,
+"nameCn": "蛮牛宠物",
+"descriptionCn": "隨機獲得凯里恩蛋、里尔莎蛋、萨比特蛋、史奈洛蛋x1（概率≈1%）",
+"nameKr": "토우트류 페트",
+"descriptionKr": "랜덤으로 타우트, 토우트, 샤우트, 바우트 알 획득(확률 1%)",
+"imageId": 250280,
 "Item": [
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 93019
+"itemId": 93219
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 93020
+"itemId": 93220
+},
+{
+"itemNumStr": "1",
+"rate": 10000,
+"itemId": 93221
+},
+{
+"itemNumStr": "1",
+"rate": 10000,
+"itemId": 93222
 }
 ],
-"nameTn": "魔獸系",
-"descriptionTn": "隨機獲得火魔獸蛋、風魔獸蛋x1（概率≈1%）"
+"nameTn": "蠻牛寵物",
+"descriptionTn": "隨機獲得凱裏恩蛋、裏爾莎蛋、薩比特蛋、史奈洛蛋x1（概率≈1%）"
 },
 {
 "ID": 1002,
-"nameCn": "魔兽骑证",
-"descriptionCn": "随机获得火魔骑证、风魔骑证x1（概率≈1%）",
-"nameKr": "악마류 탑승권",
-"descriptionKr": "랜덤으로 화악마 탑승권, 풍악마 탑승권 ×1 획득 (확률 약 1%)",
-"imageId": 250266,
+"nameCn": "蛮牛骑证",
+"descriptionCn": "隨機獲得凯里恩骑证、里尔莎骑证、萨比特骑证、史奈洛骑证x1（概率≈1%）",
+"nameKr": "토우트류 탑승권",
+"descriptionKr": "랜덤으로 타우트, 토우트, 샤우트, 바우트 탑승권 획득(확률 1%)",
+"imageId": 250283,
 "Item": [
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 90736
+"itemId": 93229
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 90737
+"itemId": 93230
+},
+{
+"itemNumStr": "1",
+"rate": 10000,
+"itemId": 93231
+},
+{
+"itemNumStr": "1",
+"rate": 10000,
+"itemId": 93232
 }
 ],
-"nameTn": "魔獸騎證",
-"descriptionTn": "隨機獲得火魔騎證、風魔騎證x1（概率≈1%）"
+"nameTn": "蠻牛騎證",
+"descriptionTn": "隨機獲得凱裏恩騎證、裏爾莎騎證、薩比特騎證、史奈洛騎證x1（概率≈1%）"
 },
 {
 "ID": 1003,
-"nameCn": "2D人龙进化石",
-"descriptionCn": "获得2D人龙进化石x1（概率≈2%）",
-"nameKr": "2D 얀기로류 진화석",
-"descriptionKr": "2D 얀기로류 진화석 ×1 획득 (확률 약 2%)",
-"imageId": 250268,
+"nameCn": "魔改进化石",
+"descriptionCn": "獲得魔化魔兽進化石x1（概率≈2%）",
+"nameKr": "악마류 진화석",
+"descriptionKr": "악마류 진화석 획득(확률 2%)",
+"imageId": 250277,
 "Item": [
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 93022
+"itemId": 93245
 }
 ],
-"nameTn": "2D人龍進化石",
-"descriptionTn": "獲得2D人龍進化石x1（概率≈2%）"
+"nameTn": "魔改進化石",
+"descriptionTn": "獲得魔化魔獸進化石x1（概率≈2%）"
 },
 {
 "ID": 1004,
-"nameCn": "圣兽蛋",
-"descriptionCn": "随机获得白虎蛋、朱雀蛋x1（概率≈0.5%）",
-"nameKr": "사신수 알",
-"descriptionKr": "랜덤으로 백호 알, 주작 알 ×1 획득 (확률 약 0.5%)",
-"imageId": 250271,
+"nameCn": "双翼机豹蛋",
+"descriptionCn": "隨機獲得双翼机豹蛋（概率≈0.5%）",
+"nameKr": "쌍익 라이비 알",
+"descriptionKr": "쌍익 라이비 획득(확률 0.5%)",
+"imageId": 250279,
 "Item": [
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 92037
+"itemId": 93223
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 92038
+"itemId": 93224
+},
+{
+"itemNumStr": "1",
+"rate": 10000,
+"itemId": 93225
+},
+{
+"itemNumStr": "1",
+"rate": 10000,
+"itemId": 93226
 }
 ],
-"nameTn": "聖獸蛋",
-"descriptionTn": "隨機獲得白虎蛋、朱雀蛋x1（概率≈0.5%）"
+"nameTn": "雙翼機豹蛋",
+"descriptionTn": "隨機獲得雙翼機豹蛋（概率≈0.5%）"
 },
 {
 "ID": 1005,
-"nameCn": "圣兽骑证",
-"descriptionCn": "随机获得白虎骑证、朱雀骑证x1（概率≈1%）",
-"nameKr": "사신수 탑승권",
-"descriptionKr": "랜덤으로 백호 탑승권, 주작 탑승권 ×1 획득 (확률 약 1%)",
-"imageId": 250260,
+"nameCn": "双翼骑证",
+"descriptionCn": "隨機獲得双翼机豹骑证（概率≈1%）",
+"nameKr": "쌍익 탑승권",
+"descriptionKr": "쌍익 라이비 탑승권 획득(확률 1%)",
+"imageId": 250278,
 "Item": [
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 90625
+"itemId": 93241
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 90626
+"itemId": 93242
+},
+{
+"itemNumStr": "1",
+"rate": 10000,
+"itemId": 93243
+},
+{
+"itemNumStr": "1",
+"rate": 10000,
+"itemId": 93244
 }
 ],
-"nameTn": "聖獸騎證",
-"descriptionTn": "隨機獲得白虎騎證、朱雀騎證x1（概率≈1%）"
+"nameTn": "雙翼騎證",
+"descriptionTn": "隨機獲得雙翼機豹騎證（概率≈1%）"
 },
 {
 "ID": 1006,
-"nameCn": "2D虎进化石",
-"descriptionCn": "获得2D虎进化石x1（概率≈2%）",
-"nameKr": "2D 호랑이류 진화석",
-"descriptionKr": "2D 호랑이류 진화석 ×1 획득 (확률 약 2%)",
-"imageId": 250249,
+"nameCn": "飞天魔暴進化石",
+"descriptionCn": "獲得飞天魔暴進化石x1（概率≈2%）",
+"nameKr": "비천 마룡 진화석",
+"descriptionKr": "비천 마룡 진화석 획득(확률 2%)",
+"imageId": 250285,
 "Item": [
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 93021
+"itemId": 93246
 }
 ],
-"nameTn": "2D虎進化石",
-"descriptionTn": "獲得2D虎進化石x1（概率≈2%）"
+"nameTn": "飛天魔暴進化石",
+"descriptionTn": "獲得飛天魔暴進化石x1（概率≈2%）"
 },
 {
 "ID": 1007,
@@ -221,35 +261,35 @@
 },
 {
 "ID": 1010,
-"nameCn": "暴龙系",
-"descriptionCn": "随机获得朵巴奈特、斑尼迪克、阿米朵、邦司凉朵蛋x1（概率≈3%）",
-"nameKr": "모가류",
-"descriptionKr": "랜덤으로 푸룡. 지가로스, 칼로스, 노르곤 알 중 ×1 획득 (확률 약 3%)",
-"imageId": 250270,
+"nameCn": "兔子系",
+"descriptionCn": "隨機獲得克拉尔、拉斯基、里拉拉、克达达x1（概率≈3%）",
+"nameKr": "토끼류",
+"descriptionKr": "랜덤으로 노스키, 라스키, 토끼 범링 중 1개 획득(확률 3%)",
+"imageId": 250282,
 "Item": [
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 92418
+"itemId": 93251
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 92419
+"itemId": 93252
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 92420
+"itemId": 93253
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 92421
+"itemId": 93254
 }
 ],
-"nameTn": "暴龍系",
-"descriptionTn": "隨機獲得朵巴奈特、斑尼迪克、阿米朵、邦司涼朵蛋x1（概率≈3%）"
+"nameTn": "兔子系",
+"descriptionTn": "隨機獲得克拉爾、拉斯基、裏拉拉、克達達x1（概率≈3%）"
 },
 {
 "ID": 1011,
@@ -288,66 +328,76 @@
 {
 "ID": 1013,
 "nameCn": "角色光环",
-"descriptionCn": "随机获得恶魔之眼、佛怒火莲、寒霜冰雪、星星之火（概率≈2%）",
+"descriptionCn": "隨機獲得蓝色圣光、绿色圣光、红色圣光、金色圣光（概率≈2%）",
 "nameKr": "캐릭터 오로라",
-"descriptionKr": "랜덤으로 케릭터 오로라 중 1개 획득 (확률 약 2%)",
+"descriptionKr": "랜덤으로 푸른 성광, 녹색 성광, 붉은 성광, 금빛 성광 획득(확률 2%)",
 "imageId": 250273,
 "Item": [
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 92139
+"itemId": 93261
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 92140
+"itemId": 93262
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 92141
+"itemId": 93263
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 92142
+"itemId": 93264
 }
 ],
 "nameTn": "角色光環",
-"descriptionTn": "隨機獲得惡魔之眼、佛怒火蓮、寒霜冰雪、星星之火（概率≈2%）"
+"descriptionTn": "隨機獲得藍色聖光、綠色聖光、紅色聖光、金色聖光（概率≈2%）"
 },
 {
 "ID": 1014,
 "nameCn": "角色皮肤",
-"descriptionCn": "随机获得精灵吉米、精灵罗伦斯、精灵希希亚、精灵菲莉雅皮肤x1（概率≈2%）",
+"descriptionCn": "隨機獲得蓝小狗库比、蓝小狗米亚、红小狗罗伦斯、红小狗希希亚、筋斗云白、筋斗云黑皮膚x1（概率≈2%）",
 "nameKr": "캐릭터 스킨",
-"descriptionKr": "랜덤으로 정령 케릭터 스킨 중 ×1 획득 (확률 약 2%)",
+"descriptionKr": "랜덤으로 각종 케릭터 스킨 획득(확률 2%)",
 "imageId": 250274,
 "Item": [
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 91263
+"itemId": 93255
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 91264
+"itemId": 93256
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 91265
+"itemId": 93257
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 91266
+"itemId": 93258
+},
+{
+"itemNumStr": "1",
+"rate": 10000,
+"itemId": 93259
+},
+{
+"itemNumStr": "1",
+"rate": 10000,
+"itemId": 93260
 }
 ],
 "nameTn": "角色皮膚",
-"descriptionTn": "隨機獲得精靈吉米、精靈羅倫斯、精靈希希亞、精靈菲莉雅皮膚x1（概率≈2%）"
+"descriptionTn": "隨機獲得藍小狗庫比、藍小狗米亞、紅小狗羅倫斯、紅小狗希希亞、筋鬥雲白、筋鬥雲黑皮膚x1（概率≈2%）"
 },
 {
 "ID": 1015,
@@ -383,62 +433,67 @@
 },
 {
 "ID": 1016,
-"nameCn": "猩猩系系",
-"descriptionCn": "随机获得司尔顿、格尔希洛、梅尔顿、戈登尔顿x1（概率≈3%）",
-"nameKr": "고르돈류",
-"descriptionKr": "랜덤으로 철기돈, 실버고르돈, 고라돈, 노라돈 알 중 ×1 획득 (확률 약 3%)",
-"imageId": 250229,
+"nameCn": "双尖枪",
+"descriptionCn": "隨機獲得石、睡、混、毒 精灵的双尖枪一把",
+"nameKr": "양날창",
+"descriptionKr": "석화·수면·혼란·독 속성 정령 중 하나를 랜덤으로 획득할 수 있는 양날창 1개.",
+"imageId": 250284,
 "Item": [
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 93038
+"itemId": 93265
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 93039
+"itemId": 93266
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 93040
+"itemId": 93267
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 93041
+"itemId": 93268
 }
 ],
-"nameTn": "猩猩系系",
-"descriptionTn": "隨機獲得司爾頓、格爾希洛、梅爾頓、戈登爾頓x1（概率≈3%）"
+"nameTn": "雙尖槍",
+"descriptionTn": "隨機獲得石、睡、混、毒 精靈的雙尖槍一把"
 },
 {
 "ID": 1017,
-"nameCn": "雷龙系",
-"descriptionCn": "随机获得嘎吱拉、哥斯哥斯、蒙哥拉斯蛋x1（概率≈3%）",
-"nameKr": "프라키류",
-"descriptionKr": "랜덤으로 푸비토스, 브라키오스, 노라키토스 알 중 ×1 획득 (확률 약 3%)",
-"imageId": 250269,
+"nameCn": "鲨鱼系",
+"descriptionCn": "隨機獲得迪加、砂鲨、波波顿、梅鲁莎蛋x1（概率≈3%）",
+"nameKr": "상어류",
+"descriptionKr": "랜덤으로 석화케스, 판그라, 판그, 쟈하드 중 1개 획득(확률 3%)",
+"imageId": 250281,
 "Item": [
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 93035
+"itemId": 93247
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 93036
+"itemId": 93248
 },
 {
 "itemNumStr": "1",
 "rate": 10000,
-"itemId": 93037
+"itemId": 93249
+},
+{
+"itemNumStr": "1",
+"rate": 10000,
+"itemId": 93250
 }
 ],
-"nameTn": "雷龍系",
-"descriptionTn": "隨機獲得嘎吱拉、哥斯哥斯、蒙哥拉斯蛋x1（概率≈3%）"
+"nameTn": "鯊魚系",
+"descriptionTn": "隨機獲得迪加、砂鯊、波波頓、梅魯莎蛋x1（概率≈3%）"
 },
 {
 "ID": 1018,

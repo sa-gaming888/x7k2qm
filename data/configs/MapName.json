@@ -12827,9 +12827,9 @@
 },
 {
 "ID": 66012,
-"nameCn": "勇者空间2F",
-"nameTn": "勇者空間2F",
-"nameKrn": "용사의 공간 2층",
+"nameCn": "勇者空间",
+"nameTn": "勇者空間",
+"nameKrn": "용사의 공간",
 "mapBgm": 8,
 "type": 1,
 "fightBg": 40514

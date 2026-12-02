@@ -4,12 +4,12 @@
 "needRechargeDenar": 1000,
 "items": [
 {
-"itemId": 92119,
+"itemId": 92120,
 "num": 1
 },
 {
-"itemId": 90399,
-"num": 2
+"itemId": 93216,
+"num": 1000
 }
 ]
 },
@@ -18,12 +18,12 @@
 "needRechargeDenar": 3000,
 "items": [
 {
-"itemId": 92119,
+"itemId": 92120,
 "num": 2
 },
 {
-"itemId": 90750,
-"num": 1
+"itemId": 93216,
+"num": 2000
 }
 ]
 },
@@ -32,8 +32,12 @@
 "needRechargeDenar": 5000,
 "items": [
 {
-"itemId": 92119,
-"num": 3
+"itemId": 92120,
+"num": 2
+},
+{
+"itemId": 93216,
+"num": 2000
 },
 {
 "itemId": 90727,
@@ -46,11 +50,15 @@
 "needRechargeDenar": 8000,
 "items": [
 {
-"itemId": 92119,
+"itemId": 92120,
 "num": 5
 },
 {
-"itemId": 90726,
+"itemId": 93216,
+"num": 3000
+},
+{
+"itemId": 92357,
 "num": 1
 }
 ]
@@ -60,12 +68,20 @@
 "needRechargeDenar": 14000,
 "items": [
 {
-"itemId": 92119,
+"itemId": 92120,
 "num": 5
 },
 {
-"itemId": 90726,
-"num": 2
+"itemId": 93216,
+"num": 6000
+},
+{
+"itemId": 92357,
+"num": 1
+},
+{
+"itemId": 93227,
+"num": 1
 }
 ]
 },
@@ -74,12 +90,20 @@
 "needRechargeDenar": 20000,
 "items": [
 {
-"itemId": 92119,
+"itemId": 92120,
 "num": 10
 },
 {
-"itemId": 90726,
-"num": 2
+"itemId": 93216,
+"num": 6000
+},
+{
+"itemId": 92357,
+"num": 1
+},
+{
+"itemId": 93227,
+"num": 1
 }
 ]
 }

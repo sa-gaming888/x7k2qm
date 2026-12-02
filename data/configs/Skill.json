@@ -16223,5 +16223,114 @@
 "target": 609,
 "quality": 1,
 "skillTypeDes": 200000075
+},
+{
+"ID": 81024,
+"level": 1,
+"skillType": 1,
+"skillTypeEx": 1,
+"skillClass": 1,
+"skillBattle": 81024,
+"skillMainMap": 0,
+"skillIcon": "skill_55",
+"beforeEffect": {
+"type": 0
+},
+"afterEffectDown": {
+"type": 0
+},
+"afterEffect": {
+"type": 0
+},
+"target": 609,
+"quality": 1,
+"skillTypeDes": 200000075
+},
+{
+"ID": 81025,
+"level": 1,
+"skillType": 1,
+"skillClass": 1,
+"skillBattle": 81025,
+"skillMainMap": 0,
+"skillIcon": "skill_268",
+"beforeEffect": {
+"type": 0
+},
+"afterEffectDown": {
+"type": 0
+},
+"afterEffect": {
+"type": 0
+},
+"target": 102,
+"quality": 1,
+"skillTypeDes": 200000075
+},
+{
+"ID": 81026,
+"level": 1,
+"skillType": 1,
+"skillTypeEx": 1,
+"skillClass": 1,
+"skillBattle": 81026,
+"skillMainMap": 0,
+"skillIcon": "skill_376",
+"beforeEffect": {
+"type": 0
+},
+"afterEffectDown": {
+"type": 0
+},
+"afterEffect": {
+"type": 0
+},
+"target": 102,
+"quality": 1,
+"skillTypeDes": 200000077
+},
+{
+"ID": 81027,
+"level": 1,
+"skillType": 2,
+"skillClass": 1,
+"skillBattle": 81027,
+"skillMainMap": 0,
+"skillIcon": "skill_475",
+"beforeEffect": {
+"effectId": 100600,
+"type": 1
+},
+"afterEffectDown": {
+"type": 0
+},
+"afterEffect": {
+"effectId": 200077,
+"type": 1
+},
+"target": 102,
+"quality": 1,
+"skillTypeDes": 200000076
+},
+{
+"ID": 81028,
+"level": 1,
+"skillType": 1,
+"skillClass": 1,
+"skillBattle": 81028,
+"skillMainMap": 0,
+"skillIcon": "skill_117",
+"beforeEffect": {
+"type": 0
+},
+"afterEffectDown": {
+"type": 0
+},
+"afterEffect": {
+"type": 0
+},
+"target": 102,
+"quality": 1,
+"skillTypeDes": 200000075
 }
 ]

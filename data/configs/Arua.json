@@ -706,28 +706,36 @@
 "name": 60113,
 "frontImageId": 200200,
 "imageId": 200199,
-"iconId": 50011
+"iconId": 160932,
+"attrId": 80000008,
+"useful": true
 },
 {
 "ID": 114,
 "name": 60114,
 "frontImageId": 200202,
 "imageId": 200201,
-"iconId": 50011
+"iconId": 160927,
+"attrId": 80000008,
+"useful": true
 },
 {
 "ID": 115,
 "name": 60115,
 "frontImageId": 200204,
 "imageId": 200203,
-"iconId": 50011
+"iconId": 160931,
+"attrId": 80000008,
+"useful": true
 },
 {
 "ID": 116,
 "name": 60116,
 "frontImageId": 200206,
 "imageId": 200205,
-"iconId": 50011
+"iconId": 160800,
+"attrId": 80000008,
+"useful": true
 },
 {
 "ID": 117,
@@ -736,28 +744,28 @@
 "destn": "異常抗性：+5\\n命中：+3%\\n寵物特效外觀及能力在騎乘時無效",
 "frontImageId": 200208,
 "imageId": 200207,
-"iconId": 50011
+"iconId": 160932
 },
 {
 "ID": 118,
 "name": 60118,
 "frontImageId": 200210,
 "imageId": 200209,
-"iconId": 50011
+"iconId": 160927
 },
 {
 "ID": 119,
 "name": 60119,
 "frontImageId": 200212,
 "imageId": 200211,
-"iconId": 50011
+"iconId": 160931
 },
 {
 "ID": 120,
 "name": 60120,
 "frontImageId": 200214,
 "imageId": 200213,
-"iconId": 50011
+"iconId": 160800
 },
 {
 "ID": 121,

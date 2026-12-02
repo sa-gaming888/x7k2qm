@@ -121,6 +121,18 @@
 "hour": 20,
 "min": 30,
 "manorId": 1
+},
+{
+"week": 5,
+"hour": 20,
+"min": 30,
+"manorId": 3
+},
+{
+"week": 2,
+"hour": 20,
+"min": 30,
+"manorId": 4
 }
 ],
 "manorFightMap": [
@@ -151,8 +163,18 @@
 "y": 15,
 "outmap": 3030,
 "outx": 37,
-"cdkeySameNum": 3,
+"cdkeySameNum": 5,
 "outy": 35
+},
+{
+"manorId": 4,
+"map": 4032,
+"x": 15,
+"y": 29,
+"outmap": 4030,
+"outx": 32,
+"cdkeySameNum": 2,
+"outy": 18
 }
 ],
 "nameFirst": [
@@ -2330,7 +2352,6 @@
 "newShopBoothUpPetMaxNum": 20,
 "newItemDepotOpen": true,
 "oldItemDepotOpen": false,
-"randomPkOpen": true,
 "petEquipOpen": true,
 "newUnlockRoleFeed": [
 {

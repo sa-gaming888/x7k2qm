@@ -437,7 +437,7 @@
 "icon": 230247,
 "isRideImage": false,
 "attrId": 80000009,
-"useful": false
+"useful": true
 },
 {
 "ID": 201266,
@@ -445,7 +445,7 @@
 "icon": 230248,
 "isRideImage": false,
 "attrId": 80000009,
-"useful": false
+"useful": true
 },
 {
 "ID": 201269,
@@ -453,7 +453,7 @@
 "icon": 230249,
 "isRideImage": false,
 "attrId": 80000009,
-"useful": false
+"useful": true
 },
 {
 "ID": 201267,
@@ -461,7 +461,7 @@
 "icon": 230250,
 "isRideImage": false,
 "attrId": 80000009,
-"useful": false
+"useful": true
 },
 {
 "ID": 102031,
@@ -677,7 +677,7 @@
 "icon": 160626,
 "isRideImage": false,
 "attrId": 80000009,
-"useful": false
+"useful": true
 },
 {
 "ID": 115520,
@@ -685,7 +685,7 @@
 "icon": 160627,
 "isRideImage": false,
 "attrId": 80000009,
-"useful": false
+"useful": true
 },
 {
 "ID": 210007,

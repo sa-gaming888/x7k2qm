@@ -27289,54 +27289,72 @@
 },
 {
 "ID": 4430,
-"targetId": 92073,
+"targetId": 93227,
 "targetType": 1,
 "requireInfos": [
 {
-"itemId": 92068,
-"itemNum": 1
+"petId": 1979,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
 },
 {
-"itemId": 92069,
-"itemNum": 1
+"petId": 1980,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
 },
 {
-"itemId": 92070,
-"itemNum": 1
+"petId": 2057,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
 },
 {
-"itemId": 92071,
-"itemNum": 1
+"petId": 2058,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
 },
 {
-"currencyType": 8,
-"currencyValue": 5000
+"itemId": 93245,
+"itemNum": 1
 }
 ],
 "rate": 1000
 },
 {
 "ID": 4431,
-"targetId": 92160,
+"targetId": 93228,
 "targetType": 1,
 "requireInfos": [
 {
-"petId": 1609,
+"petId": 1644,
 "petNum": 1,
-"petPoint": 1000,
+"petPoint": 1100,
 "isSeletItemIndex": true
 },
 {
-"petId": 1611,
+"petId": 1645,
 "petNum": 1,
-"petPoint": 1340,
+"petPoint": 1100,
 "isSeletItemIndex": true
 },
 {
-"petId": 1612,
+"petId": 1646,
 "petNum": 1,
-"petPoint": 1340,
+"petPoint": 1100,
 "isSeletItemIndex": true
+},
+{
+"petId": 1647,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
+},
+{
+"itemId": 93246,
+"itemNum": 1
 }
 ],
 "rate": 1000
@@ -35846,6 +35864,934 @@
 {
 "currencyType": 3,
 "currencyValue": 9999999
+}
+],
+"rate": 1000
+},
+{
+"ID": 4952,
+"targetId": 90399,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 2
+}
+],
+"rate": 1000
+},
+{
+"ID": 4953,
+"targetId": 90627,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 3
+}
+],
+"rate": 1000
+},
+{
+"ID": 4954,
+"targetId": 92138,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 5
+}
+],
+"rate": 1000
+},
+{
+"ID": 4955,
+"targetId": 90780,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 10
+}
+],
+"rate": 1000
+},
+{
+"ID": 4956,
+"targetId": 91557,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 10
+}
+],
+"rate": 1000
+},
+{
+"ID": 4957,
+"targetId": 92119,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 15
+}
+],
+"rate": 1000
+},
+{
+"ID": 4958,
+"targetId": 92107,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 20
+}
+],
+"rate": 1000
+},
+{
+"ID": 4959,
+"targetId": 93023,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 50
+}
+],
+"rate": 1000
+},
+{
+"ID": 4960,
+"targetId": 93024,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 50
+}
+],
+"rate": 1000
+},
+{
+"ID": 4961,
+"targetId": 93025,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 50
+}
+],
+"rate": 1000
+},
+{
+"ID": 4962,
+"targetId": 90380,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 80
+}
+],
+"rate": 1000
+},
+{
+"ID": 4963,
+"targetId": 92159,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 80
+}
+],
+"rate": 1000
+},
+{
+"ID": 4964,
+"targetId": 92160,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 80
+}
+],
+"rate": 1000
+},
+{
+"ID": 4965,
+"targetId": 90379,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 150
+}
+],
+"rate": 1000
+},
+{
+"ID": 4966,
+"targetId": 90726,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93217,
+"itemNum": 200
+}
+],
+"rate": 1000
+},
+{
+"ID": 4967,
+"targetId": 90399,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 2
+}
+],
+"rate": 1000
+},
+{
+"ID": 4968,
+"targetId": 90627,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 3
+}
+],
+"rate": 1000
+},
+{
+"ID": 4969,
+"targetId": 92138,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 5
+}
+],
+"rate": 1000
+},
+{
+"ID": 4970,
+"targetId": 90780,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 10
+}
+],
+"rate": 1000
+},
+{
+"ID": 4971,
+"targetId": 91557,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 10
+}
+],
+"rate": 1000
+},
+{
+"ID": 4972,
+"targetId": 92119,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 15
+}
+],
+"rate": 1000
+},
+{
+"ID": 4973,
+"targetId": 92107,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 20
+}
+],
+"rate": 1000
+},
+{
+"ID": 4974,
+"targetId": 93023,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 50
+}
+],
+"rate": 1000
+},
+{
+"ID": 4975,
+"targetId": 93024,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 50
+}
+],
+"rate": 1000
+},
+{
+"ID": 4976,
+"targetId": 93025,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 50
+}
+],
+"rate": 1000
+},
+{
+"ID": 4977,
+"targetId": 90380,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 80
+}
+],
+"rate": 1000
+},
+{
+"ID": 4978,
+"targetId": 92159,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 80
+}
+],
+"rate": 1000
+},
+{
+"ID": 4979,
+"targetId": 92160,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 80
+}
+],
+"rate": 1000
+},
+{
+"ID": 4980,
+"targetId": 90379,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 150
+}
+],
+"rate": 1000
+},
+{
+"ID": 4981,
+"targetId": 90726,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93218,
+"itemNum": 200
+}
+],
+"rate": 1000
+},
+{
+"ID": 4982,
+"targetId": 93233,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 20426,
+"petNum": 1,
+"petPoint": 1200,
+"isSeletItemIndex": true
+},
+{
+"currencyType": 3,
+"currencyValue": 500000
+}
+],
+"rate": 1000
+},
+{
+"ID": 4983,
+"targetId": 93234,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 20427,
+"petNum": 1,
+"petPoint": 1200,
+"isSeletItemIndex": true
+},
+{
+"currencyType": 3,
+"currencyValue": 500000
+}
+],
+"rate": 1000
+},
+{
+"ID": 4984,
+"targetId": 93235,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 20428,
+"petNum": 1,
+"petPoint": 1200,
+"isSeletItemIndex": true
+},
+{
+"currencyType": 3,
+"currencyValue": 500000
+}
+],
+"rate": 1000
+},
+{
+"ID": 4985,
+"targetId": 93236,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 20429,
+"petNum": 1,
+"petPoint": 1200,
+"isSeletItemIndex": true
+},
+{
+"currencyType": 3,
+"currencyValue": 500000
+}
+],
+"rate": 1000
+},
+{
+"ID": 4986,
+"targetId": 93237,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24261,
+"petNum": 1,
+"petPoint": 1200,
+"isSeletItemIndex": true
+},
+{
+"currencyType": 3,
+"currencyValue": 500000
+}
+],
+"rate": 1000
+},
+{
+"ID": 4987,
+"targetId": 93238,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24262,
+"petNum": 1,
+"petPoint": 1200,
+"isSeletItemIndex": true
+},
+{
+"currencyType": 3,
+"currencyValue": 500000
+}
+],
+"rate": 1000
+},
+{
+"ID": 4988,
+"targetId": 93239,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24263,
+"petNum": 1,
+"petPoint": 1200,
+"isSeletItemIndex": true
+},
+{
+"currencyType": 3,
+"currencyValue": 500000
+}
+],
+"rate": 1000
+},
+{
+"ID": 4989,
+"targetId": 93240,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24264,
+"petNum": 1,
+"petPoint": 1200,
+"isSeletItemIndex": true
+},
+{
+"currencyType": 3,
+"currencyValue": 500000
+}
+],
+"rate": 1000
+},
+{
+"ID": 4990,
+"targetId": 93275,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24257,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 4991,
+"targetId": 93276,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24258,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 4992,
+"targetId": 93277,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24259,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 4993,
+"targetId": 93278,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24260,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 4994,
+"targetId": 93279,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24261,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 4995,
+"targetId": 93280,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24262,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 4996,
+"targetId": 93281,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24263,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 4997,
+"targetId": 93282,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24264,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 4998,
+"targetId": 93283,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24265,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 4999,
+"targetId": 93284,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24266,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 5000,
+"targetId": 93285,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24267,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 5001,
+"targetId": 93286,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 24268,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 5002,
+"targetId": 93287,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 20426,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 5003,
+"targetId": 93288,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 20427,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 5004,
+"targetId": 93289,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 20428,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 5005,
+"targetId": 93290,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 20429,
+"petNum": 1,
+"petPoint": 1250,
+"isSeletItemIndex": true
+}
+],
+"rate": 1000
+},
+{
+"ID": 5006,
+"targetId": 93293,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 1975,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
+},
+{
+"petId": 1976,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
+},
+{
+"petId": 1977,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
+},
+{
+"petId": 1978,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
+},
+{
+"itemId": 93291,
+"itemNum": 1
+}
+],
+"rate": 1000
+},
+{
+"ID": 5007,
+"targetId": 93294,
+"targetType": 1,
+"requireInfos": [
+{
+"petId": 1794,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
+},
+{
+"petId": 1795,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
+},
+{
+"petId": 1796,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
+},
+{
+"petId": 1797,
+"petNum": 1,
+"petPoint": 1100,
+"isSeletItemIndex": true
+},
+{
+"itemId": 93292,
+"itemNum": 1
+}
+],
+"rate": 1000
+},
+{
+"ID": 5008,
+"targetId": 93295,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93303,
+"itemNum": 5
+},
+{
+"currencyType": 3,
+"currencyValue": 1000000
+}
+],
+"rate": 1000
+},
+{
+"ID": 5009,
+"targetId": 93296,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93303,
+"itemNum": 10
+},
+{
+"currencyType": 3,
+"currencyValue": 1000000
+}
+],
+"rate": 1000
+},
+{
+"ID": 5010,
+"targetId": 93297,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93303,
+"itemNum": 20
+},
+{
+"currencyType": 3,
+"currencyValue": 1000000
+}
+],
+"rate": 1000
+},
+{
+"ID": 5011,
+"targetId": 93298,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93303,
+"itemNum": 40
+},
+{
+"currencyType": 3,
+"currencyValue": 1000000
+}
+],
+"rate": 1000
+},
+{
+"ID": 5012,
+"targetId": 93299,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93303,
+"itemNum": 80
+},
+{
+"currencyType": 3,
+"currencyValue": 1000000
+}
+],
+"rate": 1000
+},
+{
+"ID": 5013,
+"targetId": 93300,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93303,
+"itemNum": 160
+},
+{
+"currencyType": 3,
+"currencyValue": 1000000
+}
+],
+"rate": 1000
+},
+{
+"ID": 5014,
+"targetId": 93301,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93303,
+"itemNum": 240
+},
+{
+"currencyType": 3,
+"currencyValue": 1000000
+}
+],
+"rate": 1000
+},
+{
+"ID": 5015,
+"targetId": 93302,
+"targetType": 1,
+"requireInfos": [
+{
+"itemId": 93304,
+"itemNum": 100
+},
+{
+"currencyType": 3,
+"currencyValue": 1000000
 }
 ],
 "rate": 1000

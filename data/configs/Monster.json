@@ -35855,6 +35855,7 @@
 "nameKr": "지말",
 "imageId": 101154,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 39,
 "levelUpArg": 4.5,
@@ -35887,6 +35888,7 @@
 "nameKr": "수말",
 "imageId": 101152,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 39,
 "levelUpArg": 4.5,
@@ -35919,6 +35921,7 @@
 "nameKr": "화말",
 "imageId": 101153,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 39,
 "levelUpArg": 4.5,
@@ -35951,6 +35954,7 @@
 "nameKr": "풍말",
 "imageId": 101155,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 39,
 "levelUpArg": 4.5,
@@ -36713,6 +36717,7 @@
 "nameKr": "청룡",
 "imageId": 101180,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 32,
 "levelUpArg": 4.5,
@@ -39871,6 +39876,7 @@
 "nameKr": "지늑인",
 "imageId": 111440,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -39903,6 +39909,7 @@
 "nameKr": "수늑인",
 "imageId": 111437,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -39935,6 +39942,7 @@
 "nameKr": "화늑인",
 "imageId": 111438,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -39967,6 +39975,7 @@
 "nameKr": "풍늑인",
 "imageId": 111439,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -39999,6 +40008,7 @@
 "nameKr": "지악마",
 "imageId": 101438,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 39,
 "levelUpArg": 4.5,
@@ -40031,6 +40041,7 @@
 "nameKr": "화악마",
 "imageId": 101437,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 39,
 "levelUpArg": 4.5,
@@ -41962,6 +41973,7 @@
 "nameKr": "수악마",
 "imageId": 101442,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 39,
 "levelUpArg": 4.5,
@@ -41994,6 +42006,7 @@
 "nameKr": "풍악마",
 "imageId": 101443,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 39,
 "levelUpArg": 4.5,
@@ -46810,6 +46823,7 @@
 "nameKr": "주작",
 "imageId": 101616,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 32,
 "levelUpArg": 4.5,
@@ -52124,6 +52138,7 @@
 "nameKr": "현무",
 "imageId": 101760,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 32,
 "levelUpArg": 4.5,
@@ -71728,32 +71743,6 @@
 "quality": 0
 },
 {
-"ID": 10043,
-"nameCn": "火牛",
-"nameTn": "火牛",
-"nameKr": "불 황소",
-"imageId": 126333,
-"ridePetImage": 0,
-"growArg": {
-"initArg": 45,
-"levelUpArg": 4.5,
-"vitArg": 38,
-"atkArg": 28,
-"matkArg": 0,
-"defArg": 15,
-"dexArg": 45
-},
-"property": {
-"earth": 0,
-"water": 0,
-"fire": 100,
-"wind": 0
-},
-"petType": 12,
-"petRankType": 12,
-"quality": 0
-},
-{
 "ID": 10044,
 "nameCn": "绿麒麟",
 "nameTn": "綠麒麟",
@@ -72566,6 +72555,7 @@
 "nameKr": "2D진화류",
 "imageId": 126125,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -72598,6 +72588,7 @@
 "nameKr": "2D노르노르",
 "imageId": 126126,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -72630,6 +72621,7 @@
 "nameKr": "2D베르가",
 "imageId": 126123,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -72662,6 +72654,7 @@
 "nameKr": "2D베루루",
 "imageId": 126124,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -75059,6 +75052,7 @@
 "nameKr": "2D리비노",
 "imageId": 101820,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -75091,6 +75085,7 @@
 "nameKr": "2D얀기로",
 "imageId": 101821,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -75123,6 +75118,7 @@
 "nameKr": "2D반기노",
 "imageId": 101822,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -75155,6 +75151,7 @@
 "nameKr": "2D부르돈",
 "imageId": 101823,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -75187,6 +75184,7 @@
 "nameKr": "2D반보로",
 "imageId": 101874,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -84766,14 +84764,15 @@
 "nameKr": "지악마改",
 "imageId": 110116,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 39,
 "levelUpArg": 4.5,
 "vitArg": 24,
-"atkArg": 35,
+"atkArg": 41,
 "matkArg": 0,
-"defArg": 25,
-"dexArg": 33
+"defArg": 20,
+"dexArg": 30
 },
 "property": {
 "earth": 100,
@@ -84781,6 +84780,12 @@
 "fire": 0,
 "wind": 0
 },
+"skills": [
+{
+"skillId": 10185,
+"skillLevel": 5
+}
+],
 "petType": 28,
 "petRankType": 36,
 "quality": 2
@@ -84792,14 +84797,15 @@
 "nameKr": "수악마改",
 "imageId": 110117,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 39,
 "levelUpArg": 4.5,
-"vitArg": 26,
-"atkArg": 34,
+"vitArg": 25,
+"atkArg": 41,
 "matkArg": 0,
-"defArg": 21,
-"dexArg": 35
+"defArg": 18,
+"dexArg": 31
 },
 "property": {
 "earth": 0,
@@ -84807,6 +84813,12 @@
 "fire": 0,
 "wind": 0
 },
+"skills": [
+{
+"skillId": 10190,
+"skillLevel": 5
+}
+],
 "petType": 28,
 "petRankType": 36,
 "quality": 2
@@ -84818,14 +84830,15 @@
 "nameKr": "화악마改",
 "imageId": 110118,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 39,
 "levelUpArg": 4.5,
-"vitArg": 23,
-"atkArg": 35,
+"vitArg": 24,
+"atkArg": 41,
 "matkArg": 0,
-"defArg": 24,
-"dexArg": 35
+"defArg": 20,
+"dexArg": 30
 },
 "property": {
 "earth": 0,
@@ -84833,6 +84846,12 @@
 "fire": 100,
 "wind": 0
 },
+"skills": [
+{
+"skillId": 10195,
+"skillLevel": 5
+}
+],
 "petType": 28,
 "petRankType": 36,
 "quality": 2
@@ -84844,14 +84863,15 @@
 "nameKr": "풍악마改",
 "imageId": 110119,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 39,
 "levelUpArg": 4.5,
-"vitArg": 23,
-"atkArg": 35,
+"vitArg": 25,
+"atkArg": 41,
 "matkArg": 0,
-"defArg": 21,
-"dexArg": 38
+"defArg": 18,
+"dexArg": 31
 },
 "property": {
 "earth": 0,
@@ -84859,6 +84879,12 @@
 "fire": 0,
 "wind": 100
 },
+"skills": [
+{
+"skillId": 10200,
+"skillLevel": 5
+}
+],
 "petType": 28,
 "petRankType": 36,
 "quality": 2
@@ -101037,6 +101063,7 @@
 "nameKr": "카우거류",
 "imageId": 125134,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 30,
 "levelUpArg": 4.5,
@@ -101069,6 +101096,7 @@
 "nameKr": "크루거",
 "imageId": 126181,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 30,
 "levelUpArg": 4.5,
@@ -101101,6 +101129,7 @@
 "nameKr": "볼케",
 "imageId": 126183,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 30,
 "levelUpArg": 4.5,
@@ -101133,6 +101162,7 @@
 "nameKr": "카우거",
 "imageId": 126182,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 30,
 "levelUpArg": 4.5,
@@ -103357,7 +103387,7 @@
 },
 {
 "ID": 24240,
-"nameCn": "飛天螳螂-地",
+"nameCn": "飞天螳螂-地",
 "nameTn": "飛天螳螂-地",
 "nameKr": "지비천사마귀",
 "imageId": 106053,
@@ -103383,7 +103413,7 @@
 },
 {
 "ID": 24241,
-"nameCn": "飛天螳螂-水",
+"nameCn": "飞天螳螂-水",
 "nameTn": "飛天螳螂-水",
 "nameKr": "수비천사마귀",
 "imageId": 106056,
@@ -103409,7 +103439,7 @@
 },
 {
 "ID": 24242,
-"nameCn": "飛天螳螂-火",
+"nameCn": "飞天螳螂-火",
 "nameTn": "飛天螳螂-火",
 "nameKr": "화비천사마귀",
 "imageId": 106055,
@@ -103435,7 +103465,7 @@
 },
 {
 "ID": 24243,
-"nameCn": "飛天螳螂-風",
+"nameCn": "飞天螳螂-风",
 "nameTn": "飛天螳螂-風",
 "nameKr": "풍비천사마귀",
 "imageId": 106054,
@@ -103726,6 +103756,7 @@
 "nameKr": "마크론",
 "imageId": 104154,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 30,
 "levelUpArg": 4.5,
@@ -103756,6 +103787,7 @@
 "nameKr": "차크론",
 "imageId": 110484,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -103786,6 +103818,7 @@
 "nameKr": "레이론",
 "imageId": 110120,
 "ridePetImage": 0,
+"showZf": true,
 "growArg": {
 "initArg": 31,
 "levelUpArg": 4.5,
@@ -103807,6 +103840,874 @@
 "skillLevel": 1
 }
 ],
+"quality": 0
+},
+{
+"ID": 24257,
+"nameCn": "凯里恩",
+"nameTn": "凱裏恩",
+"nameKr": "타우트",
+"imageId": 125304,
+"ridePetImage": 0,
+"showZf": true,
+"growArg": {
+"initArg": 38,
+"levelUpArg": 4.5,
+"vitArg": 24,
+"atkArg": 40,
+"matkArg": 0,
+"defArg": 28,
+"dexArg": 23
+},
+"property": {
+"earth": 100,
+"water": 0,
+"fire": 0,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81026,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 30,
+"quality": 2
+},
+{
+"ID": 24258,
+"nameCn": "里尔莎",
+"nameTn": "裏爾莎",
+"nameKr": "토우트",
+"imageId": 126386,
+"ridePetImage": 0,
+"showZf": true,
+"growArg": {
+"initArg": 38,
+"levelUpArg": 4.5,
+"vitArg": 24,
+"atkArg": 40,
+"matkArg": 0,
+"defArg": 28,
+"dexArg": 23
+},
+"property": {
+"earth": 0,
+"water": 100,
+"fire": 0,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81026,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 30,
+"quality": 2
+},
+{
+"ID": 24259,
+"nameCn": "萨比特",
+"nameTn": "薩比特",
+"nameKr": "바우트",
+"imageId": 125303,
+"ridePetImage": 0,
+"showZf": true,
+"growArg": {
+"initArg": 38,
+"levelUpArg": 4.5,
+"vitArg": 24,
+"atkArg": 40,
+"matkArg": 0,
+"defArg": 28,
+"dexArg": 23
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 100,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81026,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 30,
+"quality": 2
+},
+{
+"ID": 24260,
+"nameCn": "史奈洛",
+"nameTn": "史奈洛",
+"nameKr": "샤우트",
+"imageId": 126331,
+"ridePetImage": 0,
+"showZf": true,
+"growArg": {
+"initArg": 38,
+"levelUpArg": 4.5,
+"vitArg": 24,
+"atkArg": 40,
+"matkArg": 0,
+"defArg": 28,
+"dexArg": 23
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 0,
+"wind": 100
+},
+"skills": [
+{
+"skillId": 81026,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 30,
+"quality": 2
+},
+{
+"ID": 24261,
+"nameCn": "飞天魔暴-地",
+"nameTn": "飛天魔暴-地",
+"nameKr": "이계 비폭-지",
+"imageId": 210029,
+"ridePetImage": 0,
+"showZf": true,
+"growArg": {
+"initArg": 38,
+"levelUpArg": 4.5,
+"vitArg": 23,
+"atkArg": 45,
+"matkArg": 0,
+"defArg": 14,
+"dexArg": 30
+},
+"property": {
+"earth": 100,
+"water": 0,
+"fire": 0,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81024,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 28,
+"quality": 2
+},
+{
+"ID": 24262,
+"nameCn": "飞天魔暴-水",
+"nameTn": "飛天魔暴-水",
+"nameKr": "이계 비폭-수",
+"imageId": 210015,
+"ridePetImage": 0,
+"showZf": true,
+"growArg": {
+"initArg": 38,
+"levelUpArg": 4.5,
+"vitArg": 23,
+"atkArg": 45,
+"matkArg": 0,
+"defArg": 14,
+"dexArg": 30
+},
+"property": {
+"earth": 0,
+"water": 100,
+"fire": 0,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81024,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 28,
+"quality": 2
+},
+{
+"ID": 24263,
+"nameCn": "飞天魔暴-火",
+"nameTn": "飛天魔暴-火",
+"nameKr": "이계 비폭-화",
+"imageId": 210023,
+"ridePetImage": 0,
+"showZf": true,
+"growArg": {
+"initArg": 38,
+"levelUpArg": 4.5,
+"vitArg": 23,
+"atkArg": 45,
+"matkArg": 0,
+"defArg": 14,
+"dexArg": 30
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 100,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81024,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 28,
+"quality": 2
+},
+{
+"ID": 24264,
+"nameCn": "飞天魔暴-风",
+"nameTn": "飛天魔暴-風",
+"nameKr": "이계 비폭-풍",
+"imageId": 210035,
+"ridePetImage": 0,
+"showZf": true,
+"growArg": {
+"initArg": 38,
+"levelUpArg": 4.5,
+"vitArg": 23,
+"atkArg": 45,
+"matkArg": 0,
+"defArg": 14,
+"dexArg": 30
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 0,
+"wind": 100
+},
+"skills": [
+{
+"skillId": 81024,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 28,
+"quality": 2
+},
+{
+"ID": 24265,
+"nameCn": "双翼机豹-地",
+"nameTn": "雙翼機豹-地",
+"nameKr": "쌍익 기계표범-지",
+"imageId": 210033,
+"ridePetImage": 0,
+"showZf": true,
+"growArg": {
+"initArg": 32,
+"levelUpArg": 4.5,
+"vitArg": 23,
+"atkArg": 48,
+"matkArg": 0,
+"defArg": 16,
+"dexArg": 32
+},
+"property": {
+"earth": 100,
+"water": 0,
+"fire": 0,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81025,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 28,
+"quality": 2
+},
+{
+"ID": 24266,
+"nameCn": "双翼机豹-水",
+"nameTn": "雙翼機豹-水",
+"nameKr": "쌍익 기계표범-수",
+"imageId": 210039,
+"ridePetImage": 0,
+"showZf": true,
+"growArg": {
+"initArg": 32,
+"levelUpArg": 4.5,
+"vitArg": 24,
+"atkArg": 49,
+"matkArg": 0,
+"defArg": 13,
+"dexArg": 33
+},
+"property": {
+"earth": 0,
+"water": 100,
+"fire": 0,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81025,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 28,
+"quality": 2
+},
+{
+"ID": 24267,
+"nameCn": "双翼机豹-火",
+"nameTn": "雙翼機豹-火",
+"nameKr": "쌍익 기계표범-화",
+"imageId": 210027,
+"ridePetImage": 0,
+"showZf": true,
+"growArg": {
+"initArg": 32,
+"levelUpArg": 4.5,
+"vitArg": 23,
+"atkArg": 48,
+"matkArg": 0,
+"defArg": 16,
+"dexArg": 32
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 100,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81025,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 28,
+"quality": 2
+},
+{
+"ID": 24268,
+"nameCn": "双翼机豹-风",
+"nameTn": "雙翼機豹-風",
+"nameKr": "쌍익 기계표범-풍",
+"imageId": 210021,
+"ridePetImage": 0,
+"showZf": true,
+"growArg": {
+"initArg": 32,
+"levelUpArg": 4.5,
+"vitArg": 24,
+"atkArg": 44,
+"matkArg": 0,
+"defArg": 12,
+"dexArg": 40
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 0,
+"wind": 100
+},
+"skills": [
+{
+"skillId": 81025,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 28,
+"quality": 2
+},
+{
+"ID": 24269,
+"nameCn": "帖格林巴肯",
+"nameTn": "帖格林巴肯",
+"nameKr": "기계지늑",
+"imageId": 112938,
+"ridePetImage": 0,
+"growArg": {
+"initArg": 31,
+"levelUpArg": 4.5,
+"vitArg": 26,
+"atkArg": 46,
+"matkArg": 0,
+"defArg": 10,
+"dexArg": 36
+},
+"property": {
+"earth": 100,
+"water": 0,
+"fire": 0,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81028,
+"skillLevel": 1
+}
+],
+"petType": 12,
+"petRankType": 12,
+"quality": 0
+},
+{
+"ID": 24270,
+"nameCn": "帖雷恩巴肯",
+"nameTn": "帖雷恩巴肯",
+"nameKr": "기계수늑",
+"imageId": 112926,
+"ridePetImage": 0,
+"growArg": {
+"initArg": 31,
+"levelUpArg": 4.5,
+"vitArg": 26,
+"atkArg": 46,
+"matkArg": 0,
+"defArg": 10,
+"dexArg": 36
+},
+"property": {
+"earth": 0,
+"water": 100,
+"fire": 0,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81028,
+"skillLevel": 1
+}
+],
+"petType": 12,
+"petRankType": 12,
+"quality": 0
+},
+{
+"ID": 24271,
+"nameCn": "帖法亚巴肯",
+"nameTn": "帖法亞巴肯",
+"nameKr": "기계화늑",
+"imageId": 112929,
+"ridePetImage": 0,
+"growArg": {
+"initArg": 31,
+"levelUpArg": 4.5,
+"vitArg": 26,
+"atkArg": 46,
+"matkArg": 0,
+"defArg": 10,
+"dexArg": 36
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 100,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81028,
+"skillLevel": 1
+}
+],
+"petType": 12,
+"petRankType": 12,
+"quality": 0
+},
+{
+"ID": 24272,
+"nameCn": "帖奇欧巴肯",
+"nameTn": "帖奇歐巴肯",
+"nameKr": "기계풍늑",
+"imageId": 112932,
+"ridePetImage": 0,
+"growArg": {
+"initArg": 31,
+"levelUpArg": 4.5,
+"vitArg": 26,
+"atkArg": 46,
+"matkArg": 0,
+"defArg": 10,
+"dexArg": 36
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 0,
+"wind": 100
+},
+"skills": [
+{
+"skillId": 81028,
+"skillLevel": 1
+}
+],
+"petType": 8,
+"petRankType": 8,
+"quality": 0
+},
+{
+"ID": 24273,
+"nameCn": "帖伊基欧",
+"nameTn": "帖伊基歐",
+"nameKr": "기계지말",
+"imageId": 115070,
+"ridePetImage": 0,
+"growArg": {
+"initArg": 39,
+"levelUpArg": 4.5,
+"vitArg": 24,
+"atkArg": 47,
+"matkArg": 0,
+"defArg": 15,
+"dexArg": 30
+},
+"property": {
+"earth": 100,
+"water": 0,
+"fire": 0,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81008,
+"skillLevel": 1
+},
+{
+"skillId": 81027,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 28,
+"quality": 2
+},
+{
+"ID": 24274,
+"nameCn": "帖伊洛比",
+"nameTn": "帖伊洛比",
+"nameKr": "기계수말",
+"imageId": 115068,
+"ridePetImage": 0,
+"growArg": {
+"initArg": 39,
+"levelUpArg": 4.5,
+"vitArg": 24,
+"atkArg": 47,
+"matkArg": 0,
+"defArg": 15,
+"dexArg": 30
+},
+"property": {
+"earth": 0,
+"water": 100,
+"fire": 0,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81008,
+"skillLevel": 1
+},
+{
+"skillId": 81027,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 28,
+"quality": 2
+},
+{
+"ID": 24275,
+"nameCn": "帖伊吉鲁",
+"nameTn": "帖伊吉魯",
+"nameKr": "기계화말",
+"imageId": 115069,
+"ridePetImage": 0,
+"growArg": {
+"initArg": 39,
+"levelUpArg": 4.5,
+"vitArg": 24,
+"atkArg": 47,
+"matkArg": 0,
+"defArg": 13,
+"dexArg": 32
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 100,
+"wind": 0
+},
+"skills": [
+{
+"skillId": 81008,
+"skillLevel": 1
+},
+{
+"skillId": 81027,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 28,
+"quality": 2
+},
+{
+"ID": 24276,
+"nameCn": "帖伊马恩",
+"nameTn": "帖伊馬恩",
+"nameKr": "기계풍말",
+"imageId": 115071,
+"ridePetImage": 0,
+"growArg": {
+"initArg": 39,
+"levelUpArg": 4.5,
+"vitArg": 24,
+"atkArg": 47,
+"matkArg": 0,
+"defArg": 13,
+"dexArg": 32
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 0,
+"wind": 100
+},
+"skills": [
+{
+"skillId": 81008,
+"skillLevel": 1
+},
+{
+"skillId": 81027,
+"skillLevel": 1
+}
+],
+"petType": 28,
+"petRankType": 28,
+"quality": 2
+},
+{
+"ID": 24277,
+"nameCn": "财神爷",
+"nameTn": "財神爺",
+"nameKr": "부의 신",
+"imageId": 101156,
+"growArg": {
+"initArg": 32,
+"levelUpArg": 4.5,
+"vitArg": 200,
+"atkArg": 120,
+"matkArg": 0,
+"defArg": 32,
+"dexArg": 40
+},
+"property": {
+"earth": 100,
+"water": 0,
+"fire": 0,
+"wind": 0
+},
+"petType": 100,
+"petRankType": 100,
+"quality": 0
+},
+{
+"ID": 24278,
+"nameCn": "财神爷",
+"nameTn": "財神爺",
+"nameKr": "부의 신",
+"imageId": 101156,
+"growArg": {
+"initArg": 32,
+"levelUpArg": 4.5,
+"vitArg": 200,
+"atkArg": 120,
+"matkArg": 0,
+"defArg": 32,
+"dexArg": 40
+},
+"property": {
+"earth": 0,
+"water": 100,
+"fire": 0,
+"wind": 0
+},
+"petType": 100,
+"petRankType": 100,
+"quality": 0
+},
+{
+"ID": 24279,
+"nameCn": "财神爷",
+"nameTn": "財神爺",
+"nameKr": "부의 신",
+"imageId": 101156,
+"growArg": {
+"initArg": 32,
+"levelUpArg": 4.5,
+"vitArg": 200,
+"atkArg": 120,
+"matkArg": 0,
+"defArg": 32,
+"dexArg": 40
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 100,
+"wind": 0
+},
+"petType": 100,
+"petRankType": 100,
+"quality": 0
+},
+{
+"ID": 24280,
+"nameCn": "财神爷",
+"nameTn": "財神爺",
+"nameKr": "부의 신",
+"imageId": 101156,
+"growArg": {
+"initArg": 32,
+"levelUpArg": 4.5,
+"vitArg": 200,
+"atkArg": 120,
+"matkArg": 0,
+"defArg": 32,
+"dexArg": 40
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 0,
+"wind": 100
+},
+"petType": 100,
+"petRankType": 100,
+"quality": 0
+},
+{
+"ID": 24281,
+"nameCn": "飞天魔暴-地",
+"nameTn": "飛天魔暴-地",
+"nameKr": "이계 비폭-지",
+"imageId": 210029,
+"growArg": {
+"initArg": 32,
+"levelUpArg": 4.5,
+"vitArg": 200,
+"atkArg": 120,
+"matkArg": 0,
+"defArg": 50,
+"dexArg": 60
+},
+"property": {
+"earth": 100,
+"water": 0,
+"fire": 0,
+"wind": 0
+},
+"petType": 100,
+"petRankType": 100,
+"quality": 0
+},
+{
+"ID": 24282,
+"nameCn": "飞天魔暴-水",
+"nameTn": "飛天魔暴-水",
+"nameKr": "이계 비폭-수",
+"imageId": 210015,
+"growArg": {
+"initArg": 32,
+"levelUpArg": 4.5,
+"vitArg": 200,
+"atkArg": 120,
+"matkArg": 0,
+"defArg": 50,
+"dexArg": 60
+},
+"property": {
+"earth": 0,
+"water": 100,
+"fire": 0,
+"wind": 0
+},
+"petType": 100,
+"petRankType": 100,
+"quality": 0
+},
+{
+"ID": 24283,
+"nameCn": "飞天魔暴-火",
+"nameTn": "飛天魔暴-火",
+"nameKr": "이계 비폭-화",
+"imageId": 210023,
+"growArg": {
+"initArg": 32,
+"levelUpArg": 4.5,
+"vitArg": 200,
+"atkArg": 120,
+"matkArg": 0,
+"defArg": 50,
+"dexArg": 60
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 100,
+"wind": 0
+},
+"petType": 100,
+"petRankType": 100,
+"quality": 0
+},
+{
+"ID": 24284,
+"nameCn": "飞天魔暴-风",
+"nameTn": "飛天魔暴-風",
+"nameKr": "이계 비폭-풍",
+"imageId": 210035,
+"growArg": {
+"initArg": 32,
+"levelUpArg": 4.5,
+"vitArg": 200,
+"atkArg": 120,
+"matkArg": 0,
+"defArg": 50,
+"dexArg": 60
+},
+"property": {
+"earth": 0,
+"water": 0,
+"fire": 0,
+"wind": 100
+},
+"petType": 100,
+"petRankType": 100,
 "quality": 0
 }
 ]

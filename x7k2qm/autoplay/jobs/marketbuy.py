@@ -19,6 +19,7 @@
 扣了錢卻對不上／送出沒回應 → JobHold 停在原地（不重送）；buyOk false 而且什麼都沒變 → JobError。
 """
 
+import copy
 import time
 from typing import Dict, List, Optional, Tuple
 
@@ -48,7 +49,7 @@ def add_args(ap) -> None:
     ap.add_argument("--item", default=None, help="要買的道具（名稱或 ID；同名的幾個 ID 一起查）")
     ap.add_argument("--currency", default="聲望", help="用哪種錢：聲望（預設）／活力／石幣（鑽石不買）")
     ap.add_argument("--max-price", dest="max_price", type=int, default=None, help="整筆價上限（實際扣的錢）")
-    ap.add_argument("--uid", type=int, default=None, help="要買的那一筆 uniqueIndex（--apply 必給，從只列的結果挑）")
+    ap.add_argument("--uid", default=None, help="要買的那一筆 uniqueIndex（--apply 必給，從只列的結果挑）；逗號分隔可以一次登入依序買多筆，任何一筆沒買成就停")
     ap.add_argument("--keep", type=int, default=KEEP_DEFAULT, help=f"買完至少留多少（預設 {KEEP_DEFAULT}）")
     ap.add_argument("--who", default=None, help="哪一隻買（預設隊長）")
     ap.add_argument("--confirm-buy", dest="confirm_buy", action="store_true", help="--apply 時一定要加（花錢、不可逆）")
@@ -72,7 +73,7 @@ def check(args) -> None:
     if getattr(args, "apply", False):
         if not getattr(args, "confirm_buy", False):
             raise JobError("交易所購買要加 --confirm-buy")
-        if not getattr(args, "uid", None):
+        if not uids_of(args):
             raise JobError("買要用 --uid 指定那一筆（先不加 --apply 只列，核對過再挑）")
 
 
@@ -153,8 +154,44 @@ def bag_free(p, who: str) -> int:
     return size - len(p.bag(who))
 
 
+def uids_of(args) -> List[int]:
+    """--uid：一個整數，或逗號分隔的多筆（不能重複）。"""
+    raw = getattr(args, "uid", None)
+    if raw is None or raw == "":
+        return []
+    parts = [x.strip() for x in str(raw).split(",") if x.strip()]
+    if not all(x.isdigit() for x in parts) or len(set(parts)) != len(parts):
+        raise JobError(f"--uid 要是 uniqueIndex（多筆用逗號分隔、不能重複）：{raw!r}")
+    return [int(x) for x in parts]
+
+
 def run(p, args) -> Tuple[str, dict]:
+    """一筆照舊；多筆（--uid a,b,c）同一次登入依序買，每筆都重讀列表、各自核對，任何一筆沒買成就停、後面不買
+    （11-17 第九、十組買第五組 28 筆阿布的水：阿布的水不能疊、只能一個一筆上架，一筆登入一次太慢，同 LESSONS #142）。"""
     check(args)
+    us = uids_of(args)
+    if not getattr(args, "apply", False) or len(us) <= 1:
+        one = copy.copy(args)
+        one.uid = us[0] if us else None
+        return _buy_one(p, one)
+    done: List[dict] = []
+    for k, u in enumerate(us):
+        one = copy.copy(args)
+        one.uid = u
+        try:
+            _, d = _buy_one(p, one)
+        except JobHold as e:
+            raise JobHold(f"第 {k + 1}/{len(us)} 筆（編號 {u}）：{e}；前面買了 {len(done)} 筆") from None
+        except JobError as e:
+            raise JobError(f"第 {k + 1}/{len(us)} 筆（編號 {u}）沒買：{e}；前面買了 {len(done)} 筆"
+                           f" {[x['uid'] for x in done]}，後面不買") from None
+        done.append(d)
+    total = sum(x["price"] for x in done)
+    return (f"買了 {len(done)} 筆，共 {total:,}，剩 {done[-1]['after']:,}",
+            {"bought": done, "price": total, "before": done[0]["before"], "after": done[-1]["after"]})
+
+
+def _buy_one(p, args) -> Tuple[str, dict]:
     names = [n for _, n in p.party]
     who = getattr(args, "who", None) or names[0]
     if who not in names:
